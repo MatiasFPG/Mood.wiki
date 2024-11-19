@@ -38,7 +38,9 @@ Casos de uso:
 Entorno de Desarrollo
 
 Plataforma: La app fue desarrollada en Android Studio, el entorno de desarrollo oficial para aplicaciones Android.
-Versiones de Android soportadas
+
+Versiones de Android soportadas:
+2022.3.1 Patch 3
 
 
 
