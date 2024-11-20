@@ -12,6 +12,7 @@ Descripción: El usuario debe poder registrar sus emociones, seleccionando una e
 Wireframe: Pantalla con un selector de emociones (íconos o lista de emociones), campo de texto para ingresar el motivo y un botón para guardar la emoción.
 
 Funcionalidad: Al presionar "Guardar emoción", la emoción seleccionada junto con el comentario y la fecha y hora se almacenan.
+
 Requerimiento 2: Ver emociones guardadas
 
 Descripción: El usuario debe poder visualizar todas las emociones que ha registrado previamente. Debe existir una opción para filtrar las emociones por tipo (por ejemplo, "Feliz", "Triste", etc.) para facilitar la búsqueda.
