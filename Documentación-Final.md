@@ -32,7 +32,7 @@ Wireframe relacionado: Pantalla con una lista de emociones de los últimos 7 dí
 
 Casos de uso:
  
-![Captura de pantalla 2024-11-18 203054](https://github.com/user-attachments/assets/256f60ec-3b85-400a-aa05-5ad8e9a21fe3)
+![Diagrama en blanco](https://github.com/user-attachments/assets/b2829d17-5d62-476e-b87e-8369b176060f)
 
 3.- Información técnica de la APP (Ej: Versiones de Android soportadas, permisos utilizados, dependencias instaladas)
 Entorno de Desarrollo
@@ -41,6 +41,7 @@ Plataforma: La app fue desarrollada en Android Studio, el entorno de desarrollo 
 
 Versiones de Android soportadas:
 2022.3.1 Patch 3
+
 
 
 
