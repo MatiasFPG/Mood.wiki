@@ -35,8 +35,9 @@ Casos de uso:
  
 ![Diagrama en blanco](https://github.com/user-attachments/assets/b2829d17-5d62-476e-b87e-8369b176060f)
 
-3.- Información técnica de la APP (Ej: Versiones de Android soportadas, permisos utilizados, dependencias instaladas)
-Entorno de Desarrollo
+3.- Información técnica de la APP:
+
+Entorno de Desarrollo:
 
 Plataforma: La app fue desarrollada en Android Studio, el entorno de desarrollo oficial para aplicaciones Android.
 
